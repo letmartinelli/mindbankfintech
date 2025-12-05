@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <title>MindBank</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Seu CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+<!-- LOGO SUPERIOR -->
+<img src="/assets/images/logocurta.png" alt="Logo MindBank" class="logo">
+
+<!-- TOPO -->
+<header id="topo" class="texto-topo py-5">
+  <div class="container text-center">
+
+    <div class="d-flex justify-content-end mb-3">
+      <label for="abrirPopup" class="btn acessar">Acessar</label>
+    </div>
+
+    <img src="/assets/images/logomind.png" alt="Logo MindBank" class="logo mb-4">
+
+    <h1 class="texto-topo">Que bom que você chegou!</h1>
+
+    <h3 class="texto-topo">
+      Um diferencial que conecta <span class="texto-verde">você</span>, com o <span class="texto-verde">futuro</span>!
+    </h3>
+
+    <p class="texto-topo mt-3">
+      A <span class="texto-verde">Mind Bank</span>, é um banco sustentável que visa mudar o entendimento
+      sobre finanças de forma ativa e facilitada, além de funcionar com parcerias
+      favorecendo ao meio ambiente e ao nosso planeta.
+    </p>
+
+    <button class="btn conheca mt-3" onclick="document.getElementById('formConheca').style.display='block'">
+      Conheça
+    </button>
+
+  </div>
+</header>
+
+<!-- BEM VINDO -->
+<section id="bemvindo" class="texto-centro py-4">
+  <p>
+    Seja bem-vindo ou
+    <label for="abrirPopup" class="btn-faça-parte btn-verde">
+      <u>faça parte.</u>
+    </label>
+  </p>
+</section>
+
+<!-- FUNCIONALIDADES -->
+<div class="bg-image-section">
+
+  <!-- BLOCO 1 -->
+  <div class="container text-center py-5">
+    <h3 class="mb-4">Diversas funcionalidades que combinam com o seu dia a dia:</h3>
+
+    <div class="row justify-content-center g-3">
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Formas de pagamento</div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Cartões com vantagens</div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Interface Personalizada</div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Cronograma Financeiro</div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Contas Adicionais</div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Investimentos</div></div>
+    </div>
+  </div>
+
+  <!-- BLOCO 2 -->
+  <div class="container text-center py-5">
+    <h3 class="mb-4">Flexibilidade e segurança para todos os momentos:</h3>
+
+    <div class="row justify-content-center g-3">
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Consultores</div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">SAC</div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Mindie</div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="caixa">Monitoramento 24h</div></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FUTURE MIND -->
+<section id="futuremind" class="text-light py-5">
+  <div class="container text-center">
+
+    <h2 class="mb-4">Future Mind</h2>
+
+    <h4>Você e o futuro, nossos <span class="texto-verde">pilares</span>!</h4>
+
+    <div id="textfm" class="mb-4 mx-auto">
+      <p>Trazendo boas práticas, instruções detalhadas ao uso dos produtos, como entender as diferenças entre diversas operações e aplicações de forma intuitiva e retorno financeiro ao cliente, partindo dele mesmo, seu principal agente.</p>
+      <p>Nossa prática relacionada ao meio ambiente, traz visibilidade e facilidade ao conhecimento da pauta. Diversos produtos não trazem apenas benefícios ao cliente, mas regam cada dia uma nova semente que abre o caminho em rumo à bioproteção do nosso mundo.</p>
+    </div>
+
+    <div class="listas-futuro d-flex justify-content-center flex-wrap gap-4">
+
+      <div class="bloco-lista">
+        <h5 class="titulo-lista">Investimentos</h5>
+        <ul>
+          <li class="fade-item">ONGs</li>
+          <li class="fade-item">Grupos Solidários</li>
+          <li class="fade-item">Ações Verdes</li>
+        </ul>
+      </div>
+
+      <div class="bloco-lista">
+        <h5 class="titulo-lista">Programa de Benefícios</h5>
+        <ul>
+          <li class="fade-item">Pontos</li>
+          <li class="fade-item">Prêmios</li>
+          <li class="fade-item">Condições Especiais</li>
+        </ul>
+      </div>
+
+      <div class="bloco-lista">
+        <h5 class="titulo-lista">Programa Educacional</h5>
+        <ul>
+          <li class="fade-item">Educação financeira</li>
+          <li class="fade-item">Biblioteca de cursos</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ECHOMIND -->
+<section id="echomind" class="text-center text-light py-5">
+  <p>Visualize, invista e gerencie, <span class="texto-verde">tudo</span> em <span class="texto-negrito">um só lugar!</span></p>
+
+  <button class="btn conheca" onclick="document.getElementById('formMindie').style.display='block'">
+    Entenda com a Mindie
+  </button>
+</section>
+
+<!-- RODAPÉ -->
+<footer class="rodape-simples">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center py-3">
+
+    <div class="footer-links">
+      <a href="#contato">Contato</a>
+      <a href="#sac">SAC</a>
+    </div>
+
+    <div class="footer-nav">
+      <a href="#login">Login</a>
+      <a href="#conheca">Conheça</a>
+      <a href="#funcionalidades">Funcionalidades</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#futuremind">FutureMind</a>
+      <a href="#echomind">EchoMind</a>
+    </div>
+
+  </div>
+</footer>
+
+<!-- FORM: Conheça -->
+<div id="formConheca" class="form-overlay" style="display:none;">
+  <div class="form-container">
+    <h3>Insira seu telefone</h3>
+    <p>Digite seu número com DDD abaixo:</p>
+
+    <form>
+      <input type="tel" class="input-campo" placeholder="(DDD) 00000-0000" required>
+
+      <p class="form-info">
+        Um consultor <span class="verde01">Mind</span> irá te chamar.
+      </p>
+
+      <button type="submit" class="btn-enviar">Enviar</button>
+      <button type="button" class="btn-fechar"
+        onclick="document.getElementById('formConheca').style.display='none'">
+        Fechar
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- FORM: Mindie -->
+<div id="formMindie" class="form-overlay" style="display:none;">
+  <div class="form-container">
+    <h3>Contato com a Mindie</h3>
+    <p>Insira seu e-mail abaixo:</p>
+
+    <form>
+      <input type="email" class="input-campo" placeholder="seuemail@exemplo.com" required>
+
+      <p class="form-info">
+        Enviaremos o contato pessoal da nossa IA <span class="verde01">Mindie</span>!
+      </p>
+
+      <button type="submit" class="btn-enviar">Enviar</button>
+      <button type="button" class="btn-fechar"
+        onclick="document.getElementById('formMindie').style.display='none'">
+        Fechar
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- POP-UP ACESSAR -->
+<label for="abrirPopup" class="btn abrir-popup">Acessar</label>
+<input type="checkbox" id="abrirPopup" class="popup-toggle">
+
+<div class="popup-fundo">
+  <div class="popup-caixa">
+    <h3>Carregando…</h3>
+    <p>Só um instante.</p>
+    <label for="abrirPopup" class="popup-fechar">Fechar</label>
+  </div>
+</div>
+
+</body>
+</html>
